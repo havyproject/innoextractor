@@ -1,1 +1,1 @@
-Official mirror for binaries archive/releases of InnoExtractor 2027 from Havy Alegria (Havysoft)
+InnoExtractor 2027 [releases](https://github.com/havyproject/innoextractor/releases) from Havy Alegria (Havysoft)
